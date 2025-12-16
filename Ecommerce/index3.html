@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeloCrest</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bungee+Tint&family=Caesar+Dressing&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Federant&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+        integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <style>
+        body {
+            color: rgb(0, 0, 0);
+            margin: 0;
+            padding: 0;
+            font-family: "Federant", serif;
+            font-weight: 1000;
+            font-style: normal;
+            text-align: justify;
+            box-sizing: border-box;
+            /* overflow-x: hidden; */
+        }
+
+        .cart {
+            position: absolute;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            right: 0;
+            top: 5%;
+            z-index: 2;
+            background-color: transparent;
+            width: 30vw;
+            height: 100vh;
+            border-radius: 10px;
+            transform: translateX(100%);
+            background-image: url('shopping icon.jpeg');
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: contain;
+            opacity: 0.2;
+            /* border: 2px solid white; */
+
+
+            h1 {
+                text-align: center;
+                position: absolute;
+                top: 10%;
+                font-size: 20px;
+                margin-bottom: 50px;
+                color: rgb(199, 196, 5);
+            }
+
+            button {
+                padding: 10px 50px;
+                margin-top: 10px;
+                font-family: "Federant", serif;
+                color: rgb(199, 196, 5);
+                border: 2px ridge rgba(255, 255, 255, 0.529);
+                border-radius: 10px;
+                font-family: "Federant", serif;
+                cursor: pointer;
+                background-color: transparent;
+            }
+
+            button:hover {
+                background-color: rgb(117, 117, 120);
+                /* background-color: #ffcc00; */
+                color: rgb(22, 22, 22);
+
+            }
+        }
+
+        #container {
+            /* background-color: rgba(236, 208, 138, 0.644); */
+
+            background: linear-gradient(135deg, #7271728d, #ffffffbd, whitesmoke);
+            box-shadow: 0 0 25px rgba(180, 0, 255, 0.2);
+            scroll-behavior: smooth;
+        }
+
+        .none {
+            display: none;
+        }
+
+        header {
+            background-color: transparent;
+            /* background-color: rgb(213, 192, 139); */
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 18px;
+            z-index: 1;
+            position: relative;
+
+            p {
+                color: whitesmoke;
+
+            }
+        }
+
+        ul {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        li {
+            margin-inline: 20px;
+            cursor: pointer;
+
+            a {
+                color: rgb(202, 195, 189);
+                text-decoration: none;
+            }
+        }
+
+        main {
+            height: 100vh;
+
+            h1 {
+                font-size: 3rem;
+                margin-left: 20px;
+            }
+
+            h2 {
+                font-weight: lighter;
+                text-align: center;
+            }
+
+            .text {
+                text-align: center;
+                margin: 50px auto;
+                width: 1000px;
+                color: rgb(45, 45, 45);
+                font-weight: lighter;
+            }
+        }
+
+        .steps {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-around;
+
+            .step {
+                width: 350px;
+            }
+
+            p {
+                color: rgb(45, 45, 45);
+
+            }
+
+            h3 {
+                text-align: center;
+            }
+
+            img {
+                border: 4px solid black;
+            }
+
+            .step3 {
+                border: none;
+            }
+        }
+
+        footer {
+            height: 70vh;
+            /* border: 2px solid black; */
+            color: rgb(255, 255, 255);
+            background-color: rgb(37, 36, 34);
+
+            .content {
+                display: flex;
+                flex-wrap: wrap;
+                flex-direction: row;
+                gap: 40px;
+                margin-top: 75px;
+                margin-left: 100px;
+            }
+
+            p {
+                opacity: 0.7;
+                cursor: pointer;
+            }
+
+            .photo {
+                margin-left: 200px;
+            }
+
+            .logo {
+                text-align: center;
+                word-spacing: 22px;
+                font-size: 30px;
+            }
+        }
+
+        @media (max-width: 760px) {
+            main {
+                height: 150vh;
+
+                h1 {
+                    text-align: center;
+
+                }
+
+                h2 {
+                    text-align: center;
+                }
+
+                .text {
+                    width: 400px;
+                    text-align: center;
+                    text-align: justify;
+
+                }
+            }
+
+            .steps {
+                flex-direction: column;
+            }
+
+            .list {
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height .4s ease;
+            }
+
+            footer h3::after {
+                content: ' ▼';
+            }
+
+            .sectoin.open .list {
+                max-height: 500px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section id="container">
+        <header>
+
+            <img class="logo"
+                style="color: transparent; margin-top: 10px; margin-left:10px; height: 30px; cursor:pointer;"
+                src="Velco_Crest_logo-removebg-preview.png" alt="logo">
+
+            <input type="text" class="bar none"
+                style="border-radius: 50px; color:rgb(220, 220, 220); background-color: transparent; font-family: Federant, serif; height: 30px; width: 250px;  padding-left:10px; transition: 1s;"
+                placeholder="Search...">
+
+            <i id="search"
+                style="position: absolute; left: 45%; margin-right: 20px; cursor: pointer;  color: rgb(156, 154, 152);"
+                class="fa-solid fa-magnifying-glass"></i>
+
+            <div class="fonts">
+                <i style="margin-right: 20px; cursor: pointer;  color: rgb(156, 154, 152);"
+                    class="fa-solid fa-user"></i>
+                <i style=" cursor: pointer; margin-right: 10px; color: rgb(156, 154, 152); user-select: none;"
+                    class="fa-solid fa-cart-shopping"></i>
+                <i style="cursor: pointer; color: rgb(156, 154, 152); margin-right: 15px; user-select: none;"
+                    class="fa-solid fa-ruler-combined"></i>
+
+            </div>
+
+        </header>
+
+        <section class="cart ">
+            <h1>Your Cart is Empty</h1>
+            <button>Add Item</button>
+        </section>
+
+        <main>
+            <h1>Know Your Size</h1>
+            <h2>Measure Your Size</h2>
+            <p class="text">Buying flip-flops online without trying is now easier than you think. Here's our simple
+                guide for you to
+                pick the size that suits you best. Quick Tip: Shopping for a half size? Order up to the next largest
+                whole size.</p>
+
+            <div class="steps">
+
+                <div class="step">
+                    <img src="post_2_1_540x_8cfb0664-7c26-4a77-992c-3d9ff30d1768_360x.avif" alt="one" class="step1">
+                    <h3>Step 1</h3>
+                    <p>WHAT YOU NEED IS A4 PAPER, RULER AND A PENCIL.</p>
+                </div>
+
+                <div class="step">
+                    <img src="step2.avif" alt="one" class="step2">
+                    <h3>Step 2</h3>
+                    <p>PUT THE PAPER ON FLAT GROUND. STEP YOUR FOOT ON THE PAPER AND DRAW.</p>
+                </div>
+
+
+                <div class="step">
+                    <img src="step3.avif" alt="three" class="step3">
+                    <h3>Step 3</h3>
+                    <p>MEASURE THE LONGEST LENGTH OF YOUR FOOT. USE THE SIZE CHART TO FIND THE RIGHT FLIP FLOP SIZE.</p>
+                </div>
+
+            </div>
+        </main>
+
+        <footer>
+            <div class="content">
+
+                <div class="content0 sectoin">
+
+                    <h3 class="title">Our Brands</h3>
+                    <div class="list">
+                        <p>MenvoCrest</p>
+                        <p>RowCrest</p>
+                        <p>CanotCrest</p>
+                    </div>
+                </div>
+
+                <div class="content1 sectoin">
+                    <h3 class="title">Support</h3>
+                    <div class="list">
+                        <p>Contact Us</p>
+                        <p>Exchange & Return</p>
+                        <p>Legal Complaince</p>
+                        <p>Privacy Policy</p>
+                        <p>FAQs</p>
+                    </div>
+                </div>
+
+                <div class="content2 sectoin">
+                    <h3 class="title">Legal</h3>
+                    <div class="list">
+
+                        <p>Terms and Condition</p>
+                        <p>Press Release</p>
+                        <p>Privacy policy</p>
+                        <p>Cookie Policy</p>
+                        <p>POSH Policy</p>
+                        <p>Investor Relation</p>
+                        <p>Extract Of Form 5A (EPFO Code)</p>
+                    </div>
+                </div>
+
+                <div class="content3 sectoin">
+                    <h3 class="title">Company</h3>
+                    <div class="list">
+
+                        <p>About Us</p>
+                        <p>VELOCREST Worldwide</p>
+                        <p>Corporate</p>
+                        <p>Franchise</p>
+                        <p>Dealership</p>
+                        <p>Recruitment</p>
+                        <p>Careers</p>
+                        <p>CSR</p>
+                        <p>Became Our Partner</p>
+                    </div>
+                </div>
+
+                <div class="photo">
+                    <h2>Stay Up to Date</h2>
+
+                    <div class="logo">
+
+                        <a href="https://github.com/Atharva-baba" target="_blank"><i class="fab fa-github hey "></i></a>
+
+                        <a href="https://telegram.com" target="_blank"><i class="fab fa-telegram hey"></i></a>
+
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram hey"></i></a>
+
+                        <a href="https://www.linkedin.com/in/atharv-panchbhai-35a657356" target="_blank"><i
+                                class="fab fa-linkedin hey"></i></a>
+
+                        <a href="https://gmail.com" target="_blank"><i class="fas fa-envelope hey"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </footer>
+        <h3 style="opacity:0.8; text-align: center; margin: 0; background-color: rgb(37, 36, 34);
+color: gray;"> &copy; VeloCrest
+            Ltd, 2025. All Rights
+            Reserved</h3>
+    </section>
+    <script defer>
+
+       const sections = document.querySelectorAll('.sectoin');
+
+       sections.forEach(sec => {
+            sec.querySelector('.title').addEventListener('click', () => {
+                sections.forEach(s => {
+                    if (s !== sec) s.classList.remove('open');
+                });
+
+                sec.classList.toggle('open');
+            });
+        });
+    </script>
+</body>
+
+</html>

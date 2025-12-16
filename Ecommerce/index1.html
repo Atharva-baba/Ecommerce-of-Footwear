@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bungee+Tint&family=Caesar+Dressing&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Federant&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* .cards {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            position: relative;
+            margin-top: 70px;
+            flex-wrap: wrap;
+        } */
+
+        .card {
+            height: 400px;
+            width: 300px;
+            border: 2px solid white;
+            border-radius: 30px;
+            background-color: rgba(101, 99, 98, 0.142);
+
+            .cardText1 {
+                padding-inline: 5px;
+
+                h1 {
+                    font-size: 20px;
+                    margin-block: 5px;
+                    opacity: 0.7;
+                }
+
+                h3 {
+                    font-size: 25px;
+                    margin-block: 10px;
+                }
+            }
+        }
+
+        img {
+            height: 65%;
+            width: 100%;
+            object-fit: cover;
+            border-top-left-radius: 30px;
+            border-top-right-radius: 30px;
+
+        }
+
+        header {
+            background-color: transparent;
+            background-color: rgb(213, 192, 139);
+            height: 60px;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 18px;
+            z-index: 1;
+            position: relative;
+
+            p {
+                color: whitesmoke;
+
+            }
+        }
+
+        .logo {}
+
+        .none {
+            display: none;
+        }
+        .container{
+            display: flex;
+            flex-wrap: wrap;
+            width: 80%;
+            float: right;
+            /* gap: 20px; */
+        }
+    </style>
+</head>
+
+
+
+<header>
+
+    <img class="logo"
+        style="color: transparent; margin-top: 10px; margin-left:10px; height: 30px; cursor:pointer; display: inline; width: 50px;"
+        src="Velco_Crest_logo-removebg-preview.png" alt="logo">
+    <!-- <ul type="none">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Our Collection</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul> -->
+    <input type="text" class="bar none"
+        style="border-radius: 50px; color:rgb(220, 220, 220); background-color: transparent; font-family: Federant, serif; height: 30px; width: 250px;  padding-left:10px; transition: 1s;"
+        placeholder="Search...">
+
+    <i id="search"
+        style="position: absolute; left: 45%; margin-right: 20px; cursor: pointer;  color: rgb(156, 154, 152);"
+        class="fa-solid fa-magnifying-glass"></i>
+
+    <div class="fonts">
+        <i style="margin-right: 20px; cursor: pointer;  color: rgb(156, 154, 152);" class="fa-solid fa-user"></i>
+        <i style=" cursor: pointer; margin-right: 10px; color: rgb(156, 154, 152);"
+            class="fa-solid fa-cart-shopping"></i>
+        <i style="cursor: pointer; color: rgb(156, 154, 152); margin-right: 15px; " class="fa-solid fa-bars"></i>
+
+    </div>
+
+</header>
+<section class="display">
+<section class="filter"></section>
+<section class="container"></section>
+</section>
+
+<body>
+    <script>
+        const container = document.querySelector('.container');
+        let countries = [];
+
+        fetch('https://dummyjson.com/products/category/mens-shoes')
+        // fetch('https://dummyjson.com/products?limit=200')
+        
+            .then(res =>
+                res.json()
+            ).then(data => {
+                countries = data
+                showCountries(data);
+            })
+            .catch(err => {
+                console.log('Error ki maki')
+            })
+        function showCountries(data) {
+            // container.innerHTML = ''
+            console.log(data)
+            data.products.forEach(el => {
+
+                let card = document.createElement('div')
+                card.classList.add('card');
+                card.innerHTML = `<img src='${el.images[0]}'/>`
+
+                container.append(card)
+            })
+        };
+
+
+
+// async function getShoes() {
+//   const url = 'https://shoes-collections.p.rapidapi.com/shoes';
+//   const options = {
+//     method: 'GET',
+//     headers: {
+//       'x-rapidapi-key': '2b3ab649cbmsha4e408a43b0776ap15e2d0jsn41c68340ef7b',
+//       'x-rapidapi-host': 'shoes-collections.p.rapidapi.com'
+//     }
+//   };
+
+//   try {
+//     const res = await fetch(url, options);
+//     const data = await res.json();
+//     console.log(data); // 👟 Full shoe list
+//   } catch (err) {
+//     console.error('Error:', err);
+//   }
+  
+// }
+
+// getShoes();
+
+    </script>
+</body>
+
+</html>

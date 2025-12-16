@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bungee+Tint&family=Caesar+Dressing&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Federant&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+        integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+    <title>VeloCrest</title>
+</head>
+
+<body>
+    
+    <section id="intros">
+        <video class="video_1" autoplay muted playinlines src="1118 (1).mp4"></video>
+    </section>
+
+    <section id="container">
+        <header>
+
+            <img class="logo"
+                style="color: transparent; margin-top: 10px; margin-left:10px; height: 30px; cursor:pointer;"
+                src="Velco_Crest_logo-removebg-preview.png" alt="logo">
+
+            <input type="text" class="bar none"
+                style="border-radius: 50px; color:rgb(220, 220, 220); background-color: transparent; font-family: Federant, serif; height: 30px; width: 250px;  padding-left:10px; transition: 1s;"
+                placeholder="Search...">
+
+            <i id="search"
+                style="position: absolute; left: 45%; margin-right: 20px; cursor: pointer;  color: rgb(156, 154, 152);"
+                class="fa-solid fa-magnifying-glass"></i>
+
+            <div class="fonts">
+                <i style="margin-right: 20px; cursor: pointer;  color: rgb(156, 154, 152);"
+                    class="fa-solid fa-user"></i>
+                <i style=" cursor: pointer; margin-right: 10px; color: rgb(156, 154, 152); user-select: none;"
+                    class="fa-solid fa-cart-shopping"></i>
+                <i style="cursor: pointer; color: rgb(156, 154, 152); margin-right: 15px; user-select: none;"
+                    class="fa-solid fa-ruler-combined"></i>
+
+            </div>
+
+        </header>
+
+        <section class="cart ">
+            <h1>Your Cart is Empty</h1>
+            <button>Add Item</button>
+        </section>
+
+        <section class="display">
+
+            <section class="page1">
+                <video class="video0" loop playsinline src="Untitled video - Made with Clipchamp (3).mp4"></video>
+
+                <h1>Unfold Your Trend</h1>
+                <p>Discover premium shoes crafted for comfort and designed for confidence. Your perfect pair awaits</p>
+
+                <div class="btn">
+                    <button>Explore Now</button>
+                    <button>Exclusive Access</button>
+                </div>
+            </section>
+
+
+            <section class="page1_5">
+                <div class="slider">
+                    <img src="carousel_banner_1.webp" alt="b1">
+                    <img src="desktop_1600_650.webp" alt="b2">
+                    <img src="Destop-1600_650.webp" alt="b3">
+                    <img src="Web-Banner-phone.webp" alt="b4">
+                </div>
+            </section>
+
+            <section class="page4">
+                <h1 class="crown">The Crown Collection</h1>
+                <span class="glow">|</span>
+                <p class="prime">[ Because premium isn’t a label — it’s a legacy. ]</p>
+
+                <div class="cards">
+                    <div class="Ccard1">
+                        <div class="box">
+                            <video class="cardVideo1" muted src="db23ba934c56f46d38004dc8c4b6e728_720w.mp4"></video>
+
+                            <div class="cardText1">
+                                <h1>VeloCrest Luxe</h1>
+                                <h3>Ignite Pro — Lightweight Comfort Sneakers</h3>
+                                ₹5,999
+                                <span class="oldPrice"
+                                    style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹7,499</span>
+                                <span class="off" style="color:#24fb24; margin-left:8px;">25% OFF</span>
+                                <br>
+                                <span style="margin-block: 7px; opacity:0.7;display: block;">Perfect grip, effortless
+                                    motion
+                                    —</span>
+                                <span>Available Sizes: 6 | 7 | 8 | 9 </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="Ccard2">
+                        <video class="cardVideo2" muted src="b0a6f4709b28933048abfc7d0c63f292.mp4"></video>
+
+                        <div class="cardText2">
+                            <h1>VeloCrest Originals</h1>
+                            <h3>Phantom X — Premium Running Shoes for Men</h3>
+                            ₹6,499
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹8,999</span>
+                            <span class="off" style="color:#24fb24; margin-left:8px;">20% OFF</span>
+                            <br>
+                            <span style="opacity:0.7; margin-block:7px; display:block;">Crafted for Style, Built for
+                                Comfort</span>
+                            <span>Available Sizes : 6 | 7 | 8 | 9 | 10</span>
+                        </div>
+                    </div>
+
+                    <div class="Ccard3">
+                        <video muted src="fafbd40f0e546bc76e681f7ac43a6aed (1).mp4" class="cardVideo3"></video>
+
+                        <div class="cardText3">
+                            <h1>VeloCrest Elite</h1>
+                            <h3>Stealth Runner — Advanced Motion Technology</h3>
+                            <span
+                                style="color:rgba(255,255,255,0.7); font-size:18px; display: block; margin-block: 7px;">COMING
+                                SOON</span>
+
+                            <span style="opacity:0.7;">Next-gen comfort meets futuristic design. Launching
+                                soon...</span><br>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <button class="crownbtn">
+                    Explore More > > >
+                </button>
+            </section>
+
+            <section class="page5">
+                <h1 class="one">Trending Now 🔥</h1>
+                <h1 class="two">Premium Edge 🔥</h1>
+                <h1 class="three">Budget Freindly 🔥</h1>
+
+                <div class="cards">
+
+                    <div class="card1">
+                        <img src="@ronniefieg announced @kith latest project with @asics teaming up for an expansive collection of @marvel inspired shoes_.jpeg"
+                            alt="card1">
+
+                        <div class="cardText1">
+                            <h1>VeloCrest Originals</h1>
+                            <h3>Athleo ATG 496 Comfortable Lightweight </h3>
+                            ₹3,499
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹6,999</span>
+                            <span class="off"
+                                style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">20%
+                                OFF</span>
+                            <br>
+
+                            <span style="display: block; margin-top: 7px;">Available Sizes : 6 | 7 | 8 | 9 | 10</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="card2">
+                        <img src="Asics Gel Kayano 5.jpeg" alt="Card2">
+
+                        <div class="cardText2">
+                            <h1>VeloCrest Motion</h1>
+                            <h3>Zephyr ZL 900 AirFlex Sneakers</h3>
+                            ₹4,299
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹7,499</span>
+                            <span class="off"
+                                style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">25%
+                                OFF</span>
+                            <br>
+                            <span style="display: block; margin-top: 7px;">Available Sizes : 7 | 8 | 9 | 10 | 11</span>
+                        </div>
+                    </div>
+
+                    <div class="card3">
+                        <img src="BijSMAAK sneaker boutique _ RESTOCK _ All 4 of the amazing Mizuno colorways just got restocked_ Go get them! _ Instagram.jpeg"
+                            alt="card3">
+
+                        <div class="cardText3">
+                            <h1>VeloCrest Urban</h1>
+                            <h3>TrailMax Pro Trek Edition</h3>
+                            ₹5,199
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹8,999</span>
+                            <span class="off"
+                                style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">30%
+                                OFF</span>
+                            <br>
+                            <span style="display: block; margin-top: 7px;">Available Sizes : 6 | 7 | 8 | 9</span>
+                        </div>
+                    </div>
+
+                    <div class="card4">
+                        <img src="Step and stand out in the new Bondi B3LS, where a hexagonal mesh upper and luxurious nubuck leather overlays come together in this Aloe Vera _ Succulent colourway_.jpeg"
+                            alt="card4">
+
+                        <div class="cardText4">
+                            <h1>VeloCrest Elite</h1>
+                            <h3>Phantom GX 01 Street Sport</h3>
+                            ₹6,499
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹9,999</span>
+                            <span class="off"
+                                style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">35%
+                                OFF</span>
+                            <br>
+                            <span style="display: block; margin-top: 7px;">Available Sizes : 7 | 8 | 9 | 10</span>
+                        </div>
+                    </div>
+
+                    <div class="card5">
+                        <img src="download (4).jpeg" alt="card5">
+                        <div class="cardText5">
+                            <h1>VeloCrest Airborne</h1>
+                            <h3>CloudStep X Comfort Grip Edition</h3>
+                            ₹3,899
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹6,299</span>
+                            <span class="off"
+                                style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">22%
+                                OFF</span>
+                            <br>
+                            <span style="display: block; margin-top: 7px;">Available Sizes : 6 | 7 | 8 | 9 | 10</span>
+                        </div>
+                    </div>
+
+                    <div class="card6"><img src="BSTN x New Balance 1906 10th Anniversary Exclusive.jpeg" alt="card6">
+                        <div class="cardText6">
+                            <h1>VeloCrest Pulse</h1>
+                            <h3>NeoWave 5K RapidFlex Edition</h3>
+                            ₹4,799
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹7,199</span>
+                            <span class="off"
+                                style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">28%
+                                OFF</span>
+                            <br>
+                            <span style="display: block; margin-top: 7px;">Available Sizes : 7 | 8 | 9 | 10</span>
+                        </div>
+                    </div>
+
+
+                    <div class="card7"><img src="Instagram.jpeg" alt="card7">
+
+                        <div class="cardText7">
+                            <h1>VeloCrest X-Series</h1>
+                            <h3>Volt Runner 700 Turbo Mesh</h3>
+                            ₹5,999
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹9,499</span>
+                            <span class="off"
+                                style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">35%
+                                OFF</span>
+                            <br>
+                            <span style="display: block; margin-top: 7px;">Available Sizes : 6 | 7 | 8 | 9 | 10 |
+                                11</span>
+                        </div>
+                    </div>
+
+                    <div class="card8">
+                        <img src="download (5).jpeg" alt="card8">
+                        <div class="cardText8">
+                            <h1>VeloCrest Prime</h1>
+                            <h3>NextGen Carbon Series — Coming Soon</h3>
+                            ₹7,999
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹10,999</span>
+                            <span class="off"
+                                style="display: inline; color:orange; margin-left:8px; margin-bottom: 10px;">Coming
+                                Soon</span>
+                            <br>
+                            <span style="display: block; margin-top: 7px;">Sizes & Colors Revealing Soon</span>
+                        </div>
+                    </div>
+
+                    <div class="card9"><img src="On Sale_ Women's Nike Air Max 95 OG Big Bubble _Velvet Brown_.jpeg"
+                            alt="card9">
+                        <div class="cardText9">
+                            <h1>VeloCrest Luxe</h1>
+                            <h3>Aurora Elite Handcrafted Leather Edition</h3>
+                            ₹8,499
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹12,999</span>
+                            <span class="off"
+                                style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">40%
+                                OFF</span>
+                            <br>
+                            <span style="display: block; margin-top: 7px;">Available Sizes : 7 | 8 | 9 | 10 | 11</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="more">
+                    Explore More > > >
+                </button>
+            </section>
+
+            <section class="page6">
+                <h1 class="zero">Explore Beyond Shoes</h1>
+                <h1 class="one">Crocs Collection</h1>
+                <h1 class="two">Everyday Slippers</h1>
+                <h1 class="three">Loafers or Formals</h1>
+
+                <div class="cards">
+
+                    <div class="card1">
+                        <img src="download (6).jpeg" alt="card1">
+                        <div class="cardText1">
+                            <h1>VeloCrest Crocs</h1>
+                            <h3>StreetVibe C4 — Limited Edition</h3>
+                            ₹3,899
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹6,499</span>
+                            <span class="off"
+                                style="display: inline; color:orange; margin-left:8px; margin-bottom: 10px;">Trending</span>
+                            <br>
+                            <span style="display: block; margin-top: 7px;">Available Sizes : 7 | 8 | 9 | 10 | 11</span>
+                        </div>
+                    </div>
+                    <div class="card2">
+                        <img src="download (7).jpeg" alt="card2">
+                        <div class="cardText2">
+                            <h1>VeloCrest Crocs</h1>
+                            <h3>AquaFlex C2 — Water-Resistant Style</h3>
+                            ₹2,999
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹4,499</span>
+                            <span class="off"
+                                style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">33%
+                                OFF</span>
+                            <br>
+                            <span style="display: block; margin-top: 7px;">Available Sizes : 5 | 6 | 7 | 8 | 9 |
+                                10</span>
+                        </div>
+                    </div>
+                    <div class="card3">
+                        <img src="Crocs Shoes _ Salehe Bembury X Crocs Pollex Clog Tide Turquoise Size 10 Men Deadstock Sneaker _ Color_ Blue _ Size_ 10.jpeg"
+                            alt="card3">
+                        <div class="cardText3">
+                            <h1>VeloCrest Crocs</h1>
+                            <h3>CloudStep C3 — Ultra-Soft Comfort</h3>
+                            ₹3,199
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹5,299</span>
+                            <span class="off"
+                                style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">40%
+                                OFF</span>
+                            <br>
+                            <span style="display: block; margin-top: 7px;">Available Sizes : 6 | 7 | 8 | 9</span>
+                        </div>
+                    </div>
+                    <div class="card4">
+                        <img src="Men's Comfortable Anti-Slip Slippers, Fashion Sports Sandals For Outdoor Walking, With Eva Thick Sole, Beach Slides.jpeg"
+                            alt="card4">
+                        <div class="cardText4">
+                            <h1>VeloCrest Slippers</h1>
+                            <h3>ComfiStride S1 — Everyday Essential</h3>
+                            ₹1,499
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹2,499</span>
+                            <span class="off"
+                                style="display:inline; color:#24fb24; margin-left:8px; margin-bottom:10px;">40%
+                                OFF</span>
+                            <br>
+                            <span style="display:block; margin-top:7px;">Available Sizes : 6 | 7 | 8 | 9 | 10</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="card5">
+                        <img src="Men Graphic Pattern Single Band Slides.jpeg" alt="card5">
+
+                        <div class="cardText5">
+                            <h1>VeloCrest Slippers</h1>
+                            <h3>SoftTrail ST9 — Premium Foam Comfort</h3>
+                            ₹2,199
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹3,699</span>
+                            <span class="off"
+                                style="display:inline; color:#24fb24; margin-left:8px; margin-bottom:10px;">40%
+                                OFF</span>
+                            <br>
+                            <span style="display:block; margin-top:7px;">Available Sizes : 6 | 7 | 8 | 9 | 10</span>
+                        </div>
+                    </div>
+                    <div class="card6">
+                        <img src="Temu：Shop like a Billionaire.jpeg" alt="card6">
+                        <div class="cardText6">
+                            <h1>VeloCrest Slippers</h1>
+                            <h3>FlexEase F2 — Cushion Grip Slides</h3>
+                            ₹1,799
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹2,999</span>
+                            <span class="off"
+                                style="display:inline; color:#24fb24; margin-left:8px; margin-bottom:10px;">35%
+                                OFF</span>
+                            <br>
+                            <span style="display:block; margin-top:7px;">Available Sizes : 7 | 8 | 9 | 10</span>
+                        </div>
+                    </div>
+                    <div class="card7">
+                        <img src="SHOE.jpeg" alt="card7">
+                        <div class="cardText7">
+                            <h1>VeloCrest Loafers</h1>
+                            <h3>UrbanFlex LX — Classic Everyday Loafers</h3>
+                            ₹3,299
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹5,499</span>
+                            <span class="off"
+                                style="display:inline; color:#24fb24; margin-left:8px; margin-bottom:10px;">40%
+                                OFF</span>
+                            <br>
+                            <span style="display:block; margin-top:7px;">Available Sizes : 6 | 7 | 8 | 9 | 10</span>
+                        </div>
+                    </div>
+
+                    <div class="card8">
+                        <img src="A Pair Of Trendy English Style Slip-on Men's Business Leather Shoes.jpeg" alt="card8">
+                        <div class="cardText8">
+                            <h1>VeloCrest Loafers</h1>
+                            <h3>EleganStep E2 — Premium Suede Finish</h3>
+                            ₹4,499
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹7,499</span>
+                            <span class="off"
+                                style="display:inline; color:#24fb24; margin-left:8px; margin-bottom:10px;">40%
+                                OFF</span>
+                            <br>
+                            <span style="display:block; margin-top:7px;">Available Sizes : 7 | 8 | 9 | 10</span>
+                        </div>
+                    </div>
+
+                    <div class="card9">
+                        <img src="He would need a nice pair of shoes to compliment that suit that we gave him_.jpeg"
+                            alt="card9">
+                        <div class="cardText9">
+                            <h1>VeloCrest Loafers</h1>
+                            <h3>VoyageMode VM7 — Lightweight Travel Loafers</h3>
+                            ₹3,999
+                            <span class="oldPrice"
+                                style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹6,999</span>
+                            <span class="off"
+                                style="display:inline; color:#24fb24; margin-left:8px; margin-bottom:10px;">42%
+                                OFF</span>
+                            <br>
+                            <span style="display:block; margin-top:7px;">Available Sizes : 6 | 7 | 8 | 9</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="more">
+                    Explore More > > >
+                </button>
+            </section>
+
+            <!-- <section class="page7_8"> -->
+            <section class="page7">
+                <h1>Why Should You Trust VeloCrest?</h1>
+            </section>
+
+
+            <section class="page2">
+
+                <video playinline loop muted class="video1" src="ccbd218725ad4d3906aba2ff2b5ae05d.mp4"></video>
+                <div class="text">
+                    <h1>Water Proof</h1>
+                </div>
+            </section>
+
+            <section class="page3">
+
+                <video muted playinline loop class="video2" src="64236acd231f123c1b7eef70c612708d (1).mp4"></video>
+                <div class="text">
+                    <h1>Dust Proof</h1>
+                </div>
+
+            </section>
+            <section class="page3_5">
+
+                <video muted playinline loop class="video2_5" src="695609837b0028efa7fe4112481e7dd1_720w.mp4"></video>
+                <div class="text">
+                    <h1>LeatherShield™</h1>
+                </div>
+
+            </section>
+
+            <section style="background-color: gray;" class="page9">
+
+                <div class="customer">
+
+                    <h1> Customer Reviews</h1>
+                    <p style="margin: 0;padding: 0;"> ★ ★ ★ ★ ★ </p>
+                    <p>Delivery was Great received before the estimated date. Shoe was in great condition good quality
+                        perfect fit 🔥. Loved it highly recommended 😎.<br><br>
+                        ~ Piyush Dani</p>
+
+                </div>
+                <img class="feed" src="Jordan Men's Trainers £200_00.jpg">
+            </section>
+        </section>
+
+
+        <section class="seprate none">
+            <!-- <div class='headers' style="display: flex;flex-direction: column;
+             align-items: center; text-align: center; font-size:5px; background-color: rgb(231, 226, 151);justify-content: center; height: 40px;" >
+         <h1 class="first" style=" opacity: 0.7;">Shopping with us for the first time? Take 10% off.</h1>
+         <h1 class='second none'>Free Delivery when you shop for 499 or more</h1>
+          <h1 class='third none'>Your comfort matters. If something feels off, tell us @1800108600</h1>
+         </div>
+
+          <section class="product ">
+            <div class="image">
+                <img style="width: 500px; height: 500px;" src="download (7).jpeg" class="topki" alt="${title}">
+                
+                <div class="productInfo">
+                    <hr>
+                    <h1 style="color: rgba(58, 56, 56, 0.723);">Specification
+                        <i style="cursor: pointer; float: right; color: rgb(101, 98, 98);"
+                            class="fa-solid fa-angle-down sl1"></i>
+                    </h1>
+
+                    <div class="slideInfo1 none ">
+                        <table>
+                            <tr>
+                                <td>Category</td>
+                                <td style='padding-inline: 150px; color: rgb(46, 44, 44);'>Running</td>
+                            </tr>
+                            <tr>
+                                <td>Brand</td>
+                                <td style='padding-inline: 150px; color: rgb(46, 44, 44);'>VeloCrest</td>
+                            </tr>
+                            <tr>
+                                <td>Color</td>
+                                <td style='padding-inline: 150px; color: rgb(46, 44, 44);'>White</td>
+                            </tr>
+                            <tr>
+                                <td>Gender</td>
+                                <td style='padding-inline: 150px; color: rgb(46, 44, 44);'>Male</td>
+                            </tr>
+                            <tr>
+                                <td>Material</td>
+                                <td style='padding-inline: 150px; color: rgb(46, 44, 44);'>KNIT</td>
+                            </tr>
+                            <tr>
+                                <td>Sole</td>
+                                <td style='padding-inline: 150px; color: rgb(46, 44, 44);'>TPR</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <hr>
+                    <div class="arrowOne">
+                        <h1 style="color: rgba(58, 56, 56, 0.723);">Shipping
+                            <i style="cursor: pointer; float: right; color: rgb(101, 98, 98);"
+                                class="fa-solid fa-angle-down sl2"></i>
+                        </h1>
+                    </div>
+
+                    <div class="slideInfo2 none">
+                        <p style="opacity: 0.8;">Free shipping on order above Rs. 499</p>
+                    </div>
+
+                    <hr>
+
+                    <div class="arrowTwo">
+                        <h1 style="color: rgba(58, 56, 56, 0.723);">Other Information <i
+                                style="cursor: pointer;  float: right; color: rgb(101, 98, 98);"
+                                class="fa-solid fa-angle-down sl3"></i>
+                        </h1>
+                    </div>
+
+                    <div class="slideInfo3 none">
+
+                        <ol type="i" style="padding: 0; opacity: 0.9;">
+                            <li>15 days Return</li>
+                            <li>Manufactured & Marketed by: VeloCrest Footwears Limited</li>
+                            <li style="width: 400px;">Customer Care Cell: Address same as Regd. Office.
+                                Tel.: 18001092011,E-Mail:
+                                Customercare@veloCrestfootwear.com Haryana</li>
+                            <li>Cash on delivery available</li>
+                        </ol>
+                    </div>
+                    <hr>
+                </div> 
+            </div>
+
+            <div class="info">
+                <h1>${title}</h1>
+                <h3>${subtitle}</h3>
+                <h3>${priceMatch}<span class="oldPrice" style="text-decoration:line-through; opacity:0.6; margin-left:8px;">${oldPrice}</span> 
+                <span class="off"
+                        style="color:#24fb24; margin-left:8px;">${off}</span></h3>
+                (MRP inclusive of all taxes)
+
+                <br>
+                <p><span style="opacity:0.7; margin-block:7px; display:block;">Crafted for Style and Built for Comfort</span></p>
+                Available Sizes
+                <span class="size">
+                    <h4>6</h4>
+                    <h4>7</h4>
+                    <h4>8</h4>
+                    <h4>9</h4>
+                    <h4>10</h4>
+                </span>
+                Quantity
+                <div class="quantity">
+
+                    <button disabled class="minus"><i class="fa-solid fa-minus"></i></button>
+                    <h2 class="num">1
+                    </h2>
+                    <button class="plus"><i class="fa-thin fa-plus"></i>
+                    </button>
+                </div>
+
+                <div class="shop">
+                    <button class='buyBtn'>Add to Cart</button>
+                    <button>Buy Now</button>
+                </div>
+                <hr>
+
+                <div class="delivery">
+                    <h1>Delivery & Return</h1>
+                    <p>Learn About The Delivery Related Information.</p>
+                    <input maxlength="6" type="text" placeholder=" PinCode"><span class="valid">Check</span>
+                    <h6 class="none">Delivered Within 5/7 Business Days </h6>
+                </div>
+
+                <div class="icon">
+                    <div class="icon1" style="width:30px;">
+                        <i style="font-size: 50px; opacity: 0.5;" class="fa-solid fa-hand-holding-dollar"></i>
+                        <h5>pay On Delivery</h5>
+                    </div>
+                    <div class="icon2" style="width:30px;">
+
+                        <i style="font-size: 50px; opacity: 0.5" class="fa-solid fa-cash-register"></i>
+                        <h5>15 days Returnable</h5>
+                    </div>
+
+                    <div class="icon3" style="width:30px;">
+                        <i style="font-size: 50px; opacity: 0.5" class="fa-solid fa-truck-fast"></i>
+                        <h5>Free delivery upto </h5>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+      <h1 class="three">You May Also Like</h1>
+      
+        <section class="cords">
+      
+
+            <div class="cord">
+
+                <div class="card1">
+                    <img src="@ronniefieg announced @kith latest project with @asics teaming up for an expansive collection of @marvel inspired shoes_.jpeg"
+                        alt="card1">
+
+                    <div class="cardText1">
+                        <h1>VeloCrest Originals</h1>
+                        <h3>Athleo ATG 496 Comfortable </h3>
+                        ₹3,499
+                        <span style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹6,999</span>
+                        <span style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">20%
+                            OFF</span>
+                        <br>
+                        <span style="display: block; margin-top: 7px;">Available Sizes : 6 | 7 | 8 | 9 | 10</span>
+                    </div>
+
+                </div>
+
+                <div class="card2">
+                    <img src="Asics Gel Kayano 5.jpeg" alt="Card2">
+
+                    <div class="cardText2">
+                        <h1>VeloCrest Motion</h1>
+                        <h3>Zephyr ZL 900 AirFlex Sneakers</h3>
+                        ₹4,299
+                        <span style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹7,499</span>
+                        <span style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">25%
+                            OFF</span>
+                        <br>
+                        <span style="display: block; margin-top: 7px;">Available Sizes : 7 | 8 | 9 | 10 | 11</span>
+                    </div>
+                </div>
+
+
+                <div class="card3">
+                    <img src="BijSMAAK sneaker boutique _ RESTOCK _ All 4 of the amazing Mizuno colorways just got restocked_ Go get them! _ Instagram.jpeg"
+                        alt="card3">
+
+                    <div class="cardText3">
+                        <h1>VeloCrest Urban</h1>
+                        <h3>TrailMax Pro Trek Edition</h3>
+                        ₹5,199
+                        <span style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹8,999</span>
+                        <span style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">30%
+                            OFF</span>
+                        <br>
+                        <span style="display: block; margin-top: 7px;">Available Sizes : 6 | 7 | 8 | 9</span>
+                    </div>
+                </div>
+
+                <div class="card4">
+                    <img src="Step and stand out in the new Bondi B3LS, where a hexagonal mesh upper and luxurious nubuck leather overlays come together in this Aloe Vera _ Succulent colourway_.jpeg"
+                        alt="card4">
+
+                    <div class="cardText4">
+                        <h1>VeloCrest Elite</h1>
+                        <h3>Phantom GX 01 Street Sport</h3>
+                        ₹6,499
+                        <span style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹9,999</span>
+                        <span style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">35%
+                            OFF</span>
+                        <br>
+                        <span style="display: block; margin-top: 7px;">Available Sizes : 7 | 8 | 9 | 10</span>
+                    </div>
+                </div>
+
+                <div class="card5">
+                    <img src="download (4).jpeg" alt="card5">
+                    <div class="cardText5">
+                        <h1>VeloCrest Airborne</h1>
+                        <h3>CloudStep X Comfort Grip Edition</h3>
+                        ₹3,899
+                        <span style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹6,299</span>
+                        <span style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">22%
+                            OFF</span>
+                        <br>
+                        <span style="display: block; margin-top: 7px;">Available Sizes : 6 | 7 | 8 | 9 | 10</span>
+                    </div>
+                </div>
+
+                <div class="card6"><img src="BSTN x New Balance 1906 10th Anniversary Exclusive.jpeg" alt="card6">
+                    <div class="cardText6">
+                        <h1>VeloCrest Pulse</h1>
+                        <h3>NeoWave 5K RapidFlex Edition</h3>
+                        ₹4,799
+                        <span style="text-decoration:line-through; opacity:0.6; margin-left:8px;">₹7,199</span>
+                        <span style="display: inline; color:#24fb24; margin-left:8px; margin-bottom: 10px;">28%
+                            OFF</span>
+                        <br>
+                        <span style="display: block; margin-top: 7px;">Available Sizes : 7 | 8 | 9 | 10</span>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+
+        </section>
+
+        <footer>
+            <div class="content">
+
+                <div class="content0 sectoin">
+
+                    <h3 class="title">Our Brands</h3>
+                    <div class="list">
+                    <p>MenvoCrest</p>
+                    <p>RowCrest</p>
+                    <p>CanotCrest</p>
+                    </div>
+                </div>
+
+                <div class="content1 sectoin">
+                    <h3 class="title">Support</h3>
+                    <div class="list">
+                    <p>Contact Us</p>
+                    <p>Exchange & Return</p>
+                    <p>Legal Complaince</p>
+                    <p>Privacy Policy</p>
+                    <p>FAQs</p>
+                    </div>
+                </div>
+
+                <div class="content2 sectoin">
+                    <h3 class="title">Legal</h3>
+                    <div class="list">
+
+                    <p>Terms and Condition</p>
+                    <p>Press Release</p>
+                    <p>Privacy policy</p>
+                    <p>Cookie Policy</p>
+                    <p>POSH Policy</p>
+                    <p>Investor Relation</p>
+                    <p>Extract Of Form 5A (EPFO Code)</p>
+                    </div>
+                </div>
+
+                <div class="content3 sectoin">
+                    <h3 class="title">Company</h3>
+                    <div class="list">
+
+                    <p>About Us</p>
+                    <p>VELOCREST Worldwide</p>
+                    <p>Corporate</p>
+                    <p>Franchise</p>
+                    <p>Dealership</p>
+                    <p>Recruitment</p>
+                    <p>Careers</p>
+                    <p>CSR</p>
+                    <p>Became Our Partner</p>
+                    </div>
+                </div>
+
+                <div class="photo">
+                    <h2>Stay Up to Date</h2>
+
+                    <div class="logo">
+
+                        <a href="https://github.com/Atharva-baba" target="_blank"><i class="fab fa-github hey "></i></a>
+
+                        <a href="https://telegram.com" target="_blank"><i class="fab fa-telegram hey"></i></a>
+
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram hey"></i></a>
+
+                        <a href="https://www.linkedin.com/in/atharv-panchbhai-35a657356" target="_blank"><i
+                                class="fab fa-linkedin hey"></i></a>
+
+                        <a href="https://gmail.com" target="_blank"><i class="fas fa-envelope hey"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+         
+        </footer>
+         <h3 style=" opacity:0.5; text-align: center; margin-bottom: 0;"> &copy; VeloCrest Ltd, 2025. All Rights
+                Reserved</h3>
+          
+    </section>
+
+</body>
+<script src="script.js"></script>
+
+</html>

@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bungee+Tint&family=Caesar+Dressing&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Federant&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #686279;
+            margin: 0;
+            padding: 0;
+            font-family: "Federant", serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .none {
+            opacity: 0;
+            display: none;
+            /* pointer-events: none;
+            transform: translate(-50px); */
+        }
+
+        .hidden {
+            visibility: hidden;
+        }
+
+        /* .show {
+            opacity: 1;
+            pointer-events: none;
+            transform: translate(-50px);
+        } */
+
+        .container {
+            height: 100vh;
+            width: 80vw;
+            margin: 70px;
+            border-radius: 20px;
+            background-color: #2c2638;
+            transition: all 1s ease-in-out;
+            position: relative;
+
+
+            .box1 {
+                display: flex;
+                flex-direction: row;
+                justify-content: flex-start;
+                position: relative;
+                gap: 10px;
+                position: absolute;
+            }
+
+            .slider {
+                /* margin-block: 10px;
+                margin-left: 20px; */
+                overflow: hidden;
+                height: 100vh;
+                width: 50%;
+
+                img {
+                    height: 95%;
+                    width: 100%;
+                    opacity: 0.6;
+                    margin: 20px;
+                }
+            }
+
+            .forms {
+                color: whitesmoke;
+                width: 50%;
+
+
+
+                h1 {
+                    margin-top: 70px;
+                    text-align: left;
+                    font-size: 50px;
+                }
+
+                input {
+                    background-color: #3c364c;
+                    height: 40px;
+                    border-radius: 5px;
+                    display: inline;
+                    color: whitesmoke;
+                    padding-inline-start: 10px;
+                    font-size: 0.8rem;
+                    font-family: "Federant", serif;
+                    /* box-shadow: inset 4px 4px 12px #6d54b5; */
+
+                }
+
+                .first {
+                    width: 17rem;
+                }
+
+                .last {
+                    width: 17rem;
+                    margin-left: 5px;
+
+                }
+
+                .email,
+                .pass {
+                    width: 35.5rem;
+                    height: 40px;
+                    border-radius: 5px;
+                }
+
+                label {
+                    position: absolute;
+                    margin-top: 13px;
+                }
+
+                .register {
+                    display: flex;
+                    flex-direction: row;
+                    margin-block: 20px;
+                    opacity: 0.6;
+
+                    hr {
+                        width: 200px;
+                    }
+                }
+
+            }
+
+            .google,
+            .apple {
+                width: 18rem;
+                height: 45px;
+                border-radius: 5px;
+                background-color: transparent;
+                color: whitesmoke;
+                font-family: "Federant", serif;
+                font-size: 1rem;
+
+                i {
+                    margin-right: 5px;
+                }
+            }
+
+            .apple {
+                margin-left: 5px;
+
+            }
+
+            span {
+                text-decoration: underline;
+                cursor: pointer;
+            }
+
+            .create {
+                width: 36.5rem;
+                background-color: #6d54b5;
+                height: 40px;
+                margin-top: 20px;
+                border-radius: 5px;
+                font-family: "Federant", serif;
+                color: whitesmoke;
+            }
+
+        }
+
+        /* .container,
+        .container1 {
+            transition: all 0.6s ease;
+            opacity: 1;
+            transform: translateX(0);
+        } */
+
+        /* .container1 {
+            height: 100vh;
+            width: 80vw;
+            transition: all 1s ease-in-out;
+
+            margin: 70px;
+            /* padding: 0; */
+        /* border-radius: 20px;
+            background-color: #2c2638; */
+
+
+        .box2 {
+            display: flex;
+            flex-direction: row-reverse;
+            /* flex-wrap: wrap; */
+            justify-content: space-between;
+            gap: 10px;
+            position: relative;
+
+
+
+
+            .slider {
+
+                height: 100vh;
+                width: 50%;
+                overflow: hidden;
+
+                img {
+                    height: 95%;
+                    width: 100%;
+                    opacity: 0.6;
+                    margin: 20px;
+                    margin-right: 10px;
+                }
+            }
+
+            .forms {
+                color: whitesmoke;
+                width: 50%;
+                margin-left: 10px;
+
+                h1 {
+                    margin-top: 50px;
+                    text-align: center;
+                    font-size: 50px;
+                }
+
+                p {
+                    text-align: center;
+
+                }
+
+                input {
+                    background-color: #3c364c;
+                    height: 40px;
+                    border-radius: 5px;
+                    display: inline;
+                    color: whitesmoke;
+                    padding-inline-start: 10px;
+                    font-size: 0.8rem;
+                    font-family: "Federant", serif;
+                    /* box-shadow: inset 4px 4px 12px #6d54b5; */
+                }
+
+                .first {
+                    width: 17rem;
+                }
+
+                .last {
+                    width: 17rem;
+                    margin-left: 5px;
+
+                }
+
+                .email,
+                .pass {
+                    width: 35.5rem;
+                    height: 40px;
+                    border-radius: 5px;
+                }
+
+                label {
+                    position: absolute;
+                    margin-top: 13px;
+                }
+
+                .register {
+                    display: flex;
+                    flex-direction: row;
+                    margin-block: 20px;
+                    opacity: 0.6;
+
+                    hr {
+                        width: 200px;
+                    }
+                }
+
+                .fa-eye,.fa-eye-slash{
+                    position: absolute; 
+                    right: 53%; 
+                    top:51%
+                }
+
+            }
+
+            .google,
+            .apple {
+                width: 18rem;
+                height: 45px;
+                border-radius: 5px;
+                background-color: transparent;
+                color: whitesmoke;
+                font-family: "Federant", serif;
+                font-size: 1rem;
+
+                i {
+                    margin-right: 5px;
+                }
+            }
+
+            .apple {
+                margin-left: 5px;
+
+            }
+
+            span {
+                text-decoration: underline;
+                cursor: pointer;
+            }
+
+            .create {
+                width: 36.5rem;
+                background-color: #6d54b5;
+                height: 40px;
+                margin-top: 20px;
+                border-radius: 5px;
+                font-family: "Federant", serif;
+                color: whitesmoke;
+            }
+
+        }
+
+        @media screen and (max-width:698px) {
+
+            .container {
+                width: 100%;
+                height: 90vh;
+                margin: 20px;
+                overflow: hidden;
+
+                .box1 {
+                    position: relative;
+                    
+                    .slider img{
+                      display: none;
+                    } 
+
+                    .forms{
+                    width: 100%;
+
+                    .forms .fa-eye{
+                          position: absolute;
+                        top: 50%;
+                    }
+                    
+                     .first,.last{
+                        width: 22rem;
+                        margin-inline: 2px;
+                        margin-block: 10px;
+                     }
+                     .pass,.email,.create{
+                        width: 22rem;
+                        margin-inline: 2px;
+
+                     }
+                     .google,.apple{
+                          width: 22rem;
+                        margin-inline: 2px;
+                     }
+                     .register{
+
+                        hr{
+                            height: 10px;
+                            width: 180px;
+                        }
+                     }
+                   
+                    }
+
+                }
+
+                .box2 {
+                    position: relative;
+             
+                    .email,
+                    .pass {
+                        width: 22rem;
+                    }
+
+                    .create {
+                        width: 23rem;
+                    }
+
+                    .forms i .fa-user {
+                        position: absolute;
+                        top: 10%;
+                        right: 1%;
+                    }
+                    .forms .fa-eye{
+                        position: absolute;
+                        right: 5%;
+                        top: 60%;
+                    }
+                    .forms p {
+                        margin: 0 auto;
+                    }
+
+
+                    .forms .infor {
+                        margin-top: 20px;
+
+                        p {
+                            width: 20rem;
+                            padding: 10px;
+
+                        }
+                    }
+
+                    .forms h1 {
+                        text-align: center;
+                    }
+
+                    .slider img {
+                        display: none;
+                    }
+          
+                    .slider,
+                    .forms {
+                        width: 100%;
+                        height: auto;
+                    }
+                }
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section class="container">
+
+        <div class="box1 ">
+            <div class="slider">
+                <img class="img1" src="qutoes\Follow @virtuegrind for more_.jpeg" alt="1">
+                <img class="img2" src="qutoes\download (9).jpeg" alt="2">
+                <img class="img3" src="qutoes\download (13).jpeg" alt="3">
+                <img class="img4" src="qutoes\download (10).jpeg" alt="4">
+            </div>
+            <div class="forms">
+                <h1>Create An Account</h1>
+                <p>Already Have an account ? <span class="login">Log in</span></p>
+                <form>
+                    <input type="text" class="first" placeholder="First Name">
+                    <input type="text" class="last" placeholder="Last Name"><br><br>
+                    <input type="text" class="email" placeholder="Email"><br><br>
+                    <input type="password" class="pass" placeholder="Enter Your Password"> <i
+                        style="position: absolute; right: 3%; top:48.2%" class="fa-regular fa-eye"></i><br>
+                    <input type="checkbox"><label>I agree to the <span>Terms & Condition</span></label><br>
+                    <button class="create" type="submit" class="create">Create account</button>
+
+                    <div class="register">
+                        <hr>
+                        Or register With
+                        <hr>
+                    </div>
+                </form>
+
+                <button class="google"><i class="fa-brands fa-google"></i>
+                    Google</button>
+                <button class="apple"><i class="fa-brands fa-apple"></i>Apple</button>
+            </div>
+        </div>
+
+        <div class="box2 hidden">
+            <div class="slider">
+                <img class="img5" src="qutoes\Napoleon Bonaparte Quote.jpeg" alt="k">
+                <img class="img6" src="qutoes\You Know that right_.jpeg" alt="k">
+                <img class="img7" src="qutoes\Follow @virtuegrind for more_ (1).jpeg" alt="k">
+                <img class="img8" src="qutoes\download (11).jpeg" alt="k">
+            </div>
+            <div class="forms">
+                <h1>Login</h1>
+                <p> <i style="margin-right: 20px; cursor: pointer;  color: rgb(156, 154, 152); font-size: 3rem; background-color: #4140419d; padding:20px; margin: 0;border-radius: 50%;"
+                        class="fa-solid fa-user"></i></p>
+                <form>
+                    <br>
+                    <input type="text" class="email" placeholder="Email"><br><br><br>
+                    <input type="password" class="pass" placeholder="Enter Your Password"><br>
+                    <i class="fa-regular fa-eye"></i>
+
+                    <input type="checkbox"><label>I agree to the <span>Terms & Condition</span></label><br>
+                    <button class="create" type="button">log in</button>
+
+
+                    <div class="infor">
+                        <p>Forgot <span>Username </span>/ <span>Password ? </span></p>
+
+                        <p>Dont't have an account? <span class="signup">Sign Up</span></p>
+                    </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <script>
+
+        const signup = document.querySelector('.signup');
+        const login = document.querySelector('.login');
+        const container = document.querySelector('.container');
+        const box1 = document.querySelector('.box1');
+        const box2 = document.querySelector('.box2');
+        const container1 = document.querySelector('.container1');
+        const forms = document.querySelector('.forms');
+        const slider = document.querySelector('.slider');
+        const images1 = slider.querySelectorAll('.img1 , .img2 , .img3 , .img4');
+        const faeye = document.querySelectorAll('.fa-eye');
+        const pass = document.querySelectorAll('.pass');
+
+        faeye.forEach((eye, i) => {
+            eye.addEventListener('click', (e) => {
+                pass.forEach((p, j) => {
+                    if (i !== j) {
+                        p.type = 'password';
+                        faeye[j].classList.remove('fa-eye-slash');
+                        faeye[j].classList.add('fa-eye');
+                    }
+                })
+                if (pass[i].type === 'password') {
+                    pass[i].type = 'text';
+                    eye.classList.remove('fa-eye');
+                    eye.classList.add('fa-eye-slash');
+                }
+                else {
+                    pass[i].type = 'password';
+                    eye.classList.remove('fa-eye-slash');
+                    eye.classList.add('fa-eye');
+                };
+            });
+        });
+
+
+        setInterval(() => {
+
+            slider.style.transition = 'all 1s ease-in-out'
+            slider.append(slider.firstElementChild)
+        }, 3500);
+
+        clearInterval();
+
+        const slider1 = document.querySelector('.box2 .slider')
+        const images2 = slider1.querySelectorAll('.img5 , .img6 , .img7 , .img8');
+
+        setInterval(() => {
+
+            slider.style.transition = 'all 1s ease-in-out'
+            slider1.append(slider1.firstElementChild)
+        }, 3500);
+
+        clearInterval();
+
+        login.addEventListener('click', (e) => {
+
+            //   box1.classList.add('hidden')
+            //   box2.classList.remove('hidden')
+            gsap.to(box1, {
+                xPercent: -100,
+                duration: 1,
+                autoAlpha: 0,
+                ease: 'power4.inOut'
+            });
+            gsap.to(box2, {
+                xPercent: 0,
+                autoAlpha: 1,
+                duration: 1,
+                ease: "power4.inOut"
+            });
+
+
+        });
+
+        signup.addEventListener('click', (e) => {
+            gsap.to(box2, {
+                xPercent: 100,
+                duration: 1,
+                autoAlpha: 0,
+                ease: 'power4.inOut'
+            });
+            gsap.to(box1, {
+                xPercent: 0,
+                autoAlpha: 1,
+                duration: 1,
+                ease: "power4.inOut"
+            });
+        });
+
+        const create = document.querySelectorAll('.create');
+        create.forEach(el => {
+
+
+            el.addEventListener('click', (e) => {
+                alert('Login Successfully !');
+
+                setTimeout(() => {
+                    window.location.href = 'index.html'
+                }, 2000)
+            })
+        })
+
+
+        // signup.addEventsssListener('click', (e) => {
+        //     container.classList.toggle('none');
+        //     container1.classList.toggle('none');
+        // })
+        // login.addEventListener('click', (e) => {
+        //     container.classList.toggle('none');
+        //     container1.classList.toggle('none');
+        // })
+
+    </script>
+</body>
+
+</html>
